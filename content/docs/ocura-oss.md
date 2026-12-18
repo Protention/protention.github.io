@@ -10,6 +10,32 @@ Ocura OSS is a standalone Python package. Use it from the terminal, Python,
 or a coding agent. It requires Python 3.11 or later and has no runtime
 dependencies, accounts, or servers to set up.
 
+## New in 0.10.0
+
+- **Compare any two runs.** [`compare RUN_A RUN_B`](https://protention.dev/cli/#two-specific-runs) works
+  on runs already recorded, including retries. It reports the relationship, which
+  labels changed, and whether the command, launch context, and verified output differ.
+- **Observe project values.** After you review an `ocura-oss.toml` mapping,
+  `run --observe` records values the program used, such as a flag, a configuration
+  key, or what `argparse` returned. [`runs --observed`](https://protention.dev/cli/#runs-and-show) finds
+  runs by them. See [observed values](https://protention.dev/state/#stored-information-observed-values).
+- **Record less.** [`run --minimal`](https://protention.dev/cli/#run) keeps a run's outcome and timing and
+  leaves out its arguments, labels, and output.
+- **Record from an MCP client.** [`mcp --allow-run COMMAND`](https://protention.dev/cli/#mcp-let-a-client-record-runs)
+  lets an agent client start the commands you name, then wait for or stop them.
+- **Run commands from other packages.** [`ocura-oss ext NAME`](https://protention.dev/cli/#ext) runs a
+  command that another installed package registers. Such a command can record
+  outside facts with a run, such as the machine's hardware. Experimental.
+- **New ledgers stay out of Git.** `init` and `demo` write `.ocura-oss/.gitignore`.
+
+<a id="new-in-0-9-0"></a>
+<a id="new-in-0-8-0"></a>
+<a id="new-in-0-7-0"></a>
+<a id="new-in-0-6-0"></a>
+<a id="new-in-0-5-0"></a>
+
+See [release history](https://protention.dev/releases/) for changes in earlier versions.
+
 ## Install and try
 
 In a virtual environment, install [Ocura OSS from PyPI](https://pypi.org/project/ocura-oss/)
@@ -196,12 +222,12 @@ python ocura-oss/examples/history/inspect_history.py --root ./ocura-oss-demo --a
 ```
 
 Use a new destination for the demo; if it already exists from an earlier run,
-skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/examples/history/README.md)
+skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/examples/history/README.md)
 explains the JSON report and how to inspect your own ledger. No optional dependencies
 are needed.
 
 The fuller CI-report, autoregressive, and Dream demonstrations live on the
-semi-permanent [`examples/0.9` branch](https://github.com/Protention/ocura-oss/tree/examples/0.9).
+semi-permanent [`examples/0.10` branch](https://github.com/Protention/ocura-oss/tree/examples/0.10).
 See [use cases](https://protention.dev/examples/) for their requirements and checkout instructions.
 
 ## Python and automation
@@ -272,8 +298,8 @@ machine.
 - [Python API](https://protention.dev/api/): functions, typed results, and `Store`
 - [State and verification](https://protention.dev/state/): records and checks
 - [Log compression](https://protention.dev/compression/): opt-in gzip storage, verified reading, fingerprints, and compatibility
-- [Examples](https://protention.dev/examples/): the primary walkthrough and demonstrations on `examples/0.9`
-- [Migration tool](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
+- [Examples](https://protention.dev/examples/): the primary walkthrough and demonstrations on `examples/0.10`
+- [Migration tool](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
 
 The documentation for the published release is at [protention.dev](https://protention.dev/).
 The repository's `docs/` directory follows `main`.
@@ -301,28 +327,20 @@ Anyone with write access can replace both records and checksums.
 
 ## Existing projects
 
-The [changelog](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/CHANGELOG.md)
+The [changelog](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/CHANGELOG.md)
 lists release changes. A [ledger shared with 0.8](https://protention.dev/state/#format-compatibility-ledgers-written-by-0-8)
 stays in schema 3 by default. Leave `--observe` off until the project can
 move to schema 4. Read the
 [migration guide](https://protention.dev/naming/) for 0.7 and earlier.
 
-<a id="new-in-0-9-0"></a>
-<a id="new-in-0-8-0"></a>
-<a id="new-in-0-7-0"></a>
-<a id="new-in-0-6-0"></a>
-<a id="new-in-0-5-0"></a>
-
-See [release history](https://protention.dev/releases/) for changes in earlier versions.
-
 ## Project status
 
-Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/LICENSE).
+Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/LICENSE).
 Versions 0.5.0 and earlier were released under MPL-2.0. The 0.x interface and record
 format may change before 1.0, and there is no production support commitment.
 
-Bug reports and focused pull requests are welcome. See [Contributing](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/CONTRIBUTING.md)
-and the [security policy](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/SECURITY.md).
+Bug reports and focused pull requests are welcome. See [Contributing](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/CONTRIBUTING.md)
+and the [security policy](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/SECURITY.md).
 
 ## Command help
 

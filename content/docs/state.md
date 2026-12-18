@@ -51,7 +51,7 @@ and the optional SQLite index. If an existing index permits group or other
 access, observed-value lookups scan records instead of adding values to that
 index. This preserves existing permissions and leaves earlier copies in place.
 On Windows, check directory and inherited file permissions, especially on
-older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/SECURITY.md#check-access-and-retention).
+older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/SECURITY.md#check-access-and-retention).
 
 `attempts/` holds one entry for each run that has started and is not yet finalized. It is empty when nothing is running and nothing was abandoned.
 
@@ -261,7 +261,7 @@ State from 0.4 and earlier gets the same message with schema version 1 and `"ocu
 
 A new state directory starts empty. Identifiers from the old one are unknown to it, so a branch cannot name an old branch point as its source: record the baseline again before branching from it. If you need comparisons or listings from the old records later, save them with the old version first, for example `ocura-oss compare --json --from ID` and `ocura-oss branch-points --json`.
 
-The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
+The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
 
 ## Record relationships
 

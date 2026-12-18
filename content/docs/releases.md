@@ -1,8 +1,7 @@
 # Release history
 
-Highlights from earlier releases. The
-[changelog](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/CHANGELOG.md) lists
-what is new in 0.10.0.
+Highlights from earlier releases. See [New in 0.10.0](https://protention.dev/#new-in-0-10-0)
+for the latest release.
 
 ## New in 0.9.0
 
@@ -35,7 +34,7 @@ Version 0.7 added `runs` and `show` for history
 discovery, bounded verified log reads, opt-in [log compression](https://protention.dev/compression/), and
 opt-in `--json-errors` for structured failures. It also added
 `run --from ID --reason TEXT` to create and execute a variation in one call. The
-[history example](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/examples/history/README.md) starts with only a project root, retains failed
+[history example](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/examples/history/README.md) starts with only a project root, retains failed
 retries and empty variations, and returns verified excerpts with stable references.
 
 ## New in 0.6.0

@@ -105,9 +105,9 @@ it stops the command and still returns a recorded `interrupted` result. If a `ru
 process is killed instead, its attempt remains unfinished. `attempts --json` lists it, `verify --json` reports it as a problem, and
 `recover --json` closes it as `abandoned` once the command itself has stopped.
 
-On the `examples/0.9` branch, the [CI-report example](https://github.com/Protention/ocura-oss/blob/examples/0.9/examples/ci_report/README.md) demonstrates a failed test
+On the `examples/0.10` branch, the [CI-report example](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/ci_report/README.md) demonstrates a failed test
 run, a reasoned fix through the combined operation, and later inspection without
-rerunning the work. The [autoregressive example](https://github.com/Protention/ocura-oss/blob/examples/0.9/examples/autoregressive/README.md) is an executable
+rerunning the work. The [autoregressive example](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/autoregressive/README.md) is an executable
 client of this interface, with PyTorch/JAX choices and an optional Ray Core executor.
 See [use cases](https://protention.dev/examples/) for the separate checkout and requirements.
 The [Python API](https://protention.dev/api/) provides the same operations with typed results.
@@ -210,7 +210,7 @@ finish or `recover` closes them. A series of reads is not a transaction or a fro
 For a stable copy with no writers or unfinished attempts, pass `--archive` to read
 without creating ledger locks.
 
-The executable [history example](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/examples/history/README.md) implements this
+The executable [history example](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/examples/history/README.md) implements this
 workflow using public Python readers. It accepts only a root, lists all pathways
 and runs, preserves unfinished attempts, and returns exact byte references
 (`ledger_id`, `run_id`, stream, digest, offset, length). Those references survive

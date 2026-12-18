@@ -29,7 +29,7 @@ Declared parameter mappings require nonempty string values. Keys must begin with
 
 Identifier parameters take full identifiers. The shortened identifiers that the CLI accepts are expanded by [`Store.resolve_id`](https://protention.dev/api/#store-store-resolve-id).
 
-Use these operations from a script or an AI agent inside its existing execution environment. The [automation guide](https://protention.dev/automation/) describes caller responsibilities; the [training example](https://github.com/Protention/ocura-oss/blob/examples/0.9/examples/autoregressive/README.md) on the separate `examples/0.9` branch supplies PyTorch/JAX workloads with an optional local Ray executor.
+Use these operations from a script or an AI agent inside its existing execution environment. The [automation guide](https://protention.dev/automation/) describes caller responsibilities; the [training example](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/autoregressive/README.md) on the separate `examples/0.10` branch supplies PyTorch/JAX workloads with an optional local Ray executor.
 
 ## Workflow example
 
@@ -556,7 +556,7 @@ print(report.comparison.state.value)
 filtering, and unfinished attempt counts; `list_run_records()` lists all retained
 run records in start order. Neither metadata list verifies log contents.
 
-The [history example](https://github.com/Protention/ocura-oss/blob/99e9428ecb064215b05d6d81b8b9ed2683e15e46/examples/history/README.md) demonstrates a fresh caller
+The [history example](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/examples/history/README.md) demonstrates a fresh caller
 discovering every observed attempt and reading bounded, verified excerpts from an
 existing root. It leaves report composition and interpretation with the caller.
 
