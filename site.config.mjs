@@ -2,7 +2,7 @@ export const site = {
   origin: (process.env.SITE_URL || 'https://protention.dev').replace(/\/$/, ''),
   version: '0.10.0',
   repository: 'https://github.com/Protention/ocura-oss',
-  sourceRef: '932fed542366d92dcf3d324ab7d1fc30be9a6f96',
+  sourceRef: 'bf73310defc050dfe1ce1ea2e9a8cfb74b494db1',
 };
 
 export const pages = [

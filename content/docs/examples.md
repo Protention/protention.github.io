@@ -18,7 +18,7 @@ ocura-oss demo --root ./ocura-oss-demo
 python examples/history/inspect_history.py --root ./ocura-oss-demo --archive
 ```
 
-The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/932fed542366d92dcf3d324ab7d1fc30be9a6f96/examples/history/README.md) explains the report and
+The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/bf73310defc050dfe1ce1ea2e9a8cfb74b494db1/examples/history/README.md) explains the report and
 how to inspect your own ledger. No optional dependencies are needed.
 
 ## Fuller demonstrations
@@ -49,6 +49,7 @@ ledgers written by 0.8 and 0.9; it does not read or convert formats from 0.7 and
 | [Autoregressive training](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/autoregressive/README.md) | Compare a baseline with a longer training run and reconstruct the result | PyTorch or JAX; optional Ray |
 | [Dream replay](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/dream_replay/README.md) | Checkpointed training and policy replay over recorded branches | CPU PyTorch for training; no remote agent |
 | [Dream RSI](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/dream_rsi/README.md) | Experimental agent-directed training exploration and policy revision | CPU PyTorch and a signed-in Codex CLI for live agent calls |
+| [Research `ext` commands](https://github.com/Protention/ocura-oss/blob/examples/0.10/examples/ext_research/README.md) | Record the machine each run used and tabulate runs through `ocura-oss ext` | None beyond Python and Ocura OSS; `nvidia-smi` for GPU facts |
 
 Dream replay and Dream RSI are experimental examples of what callers can build
 with Ocura OSS. Each application owns its source copies, checkpoints, metrics, and
