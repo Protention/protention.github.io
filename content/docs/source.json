@@ -1,20 +1,20 @@
 {
-  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/61d98a6abeea23430ca45bbd46993c94a25ccbbd",
+  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/765462e5e335d1e2b59c37239219ee22b3d495ed",
   "version": "0.10.0",
   "packageRepository": "https://github.com/Protention/ocura-oss",
-  "packageSourceRef": "61d98a6abeea23430ca45bbd46993c94a25ccbbd",
+  "packageSourceRef": "765462e5e335d1e2b59c37239219ee22b3d495ed",
   "files": [
     {
       "file": "releases.md",
       "source": "docs/index.md",
-      "sha256": "e0b0d4ebb416fbac30c17521bd50b5a4713ad2c502d667f5a5cf289935389199",
+      "sha256": "0e16719ae7e60596e0d59ebbcaa44adeeec1e4307299332fe4810c20e13322f6",
       "originalSha256": "31f6b9b696a682a2a456ca422d74f47b18b62cbd70a1d963fe2cda1b4e6be0f8",
       "adaptation": "Highlights of 0.9 and earlier, carried over from earlier overviews, with a title and link to the current release. New in 0.9.0 moved here from the previous site overview, with its two introductions in past tense."
     },
     {
       "file": "ocura-oss.md",
       "source": "docs/index.md",
-      "sha256": "968fbcd963e4ea5a5fa0e03a52c28fce806eb78967de56ab44f09d0b5cbf5b67",
+      "sha256": "1fb10ecec37e2341018774206dbef1e31ae772cb41e84274c875aea29dc8bb6e",
       "originalSha256": "31f6b9b696a682a2a456ca422d74f47b18b62cbd70a1d963fe2cda1b4e6be0f8",
       "adaptation": "A history link and legacy anchors were added after New in 0.10.0, the only New in section in the overview. Older release highlights are in releases.md."
     },
@@ -28,20 +28,20 @@
     {
       "file": "api.md",
       "source": "docs/python-api.md",
-      "sha256": "2cd4c6b4804046901463ddbc91e0a0589c45bc14048a8114f695556beb06bada",
+      "sha256": "816001a0394c560d9487df875061004143719bc3e0dddee8d0419ba083914ee6",
       "originalSha256": "44d6ac39bdfb76575e651d7d3530b33024aefe7f439be22349d62d24ae3d2092",
       "adaptation": "Legacy inbound type anchors lead to the current type sections; this preserves links, not removed API aliases."
     },
     {
       "file": "automation.md",
       "source": "docs/automation.md",
-      "sha256": "3d24667651864d41791678918383ac448a6473c7b3952f4f650015def453a7fc",
+      "sha256": "34aba22513a46e314486d3a0806577763447034563d7b9c486e9bb1a500f0d0f",
       "originalSha256": "6af28cde6f089d7d10c20aa55eccc5205204d80a6695b278c2c5ac0c2541cc47"
     },
     {
       "file": "examples.md",
       "source": "docs/use-cases.md",
-      "sha256": "c82dbe48f5cd565b74fdfbd5f92750d00eeff389afaf33f81c4772c896db2525",
+      "sha256": "a024cd78bc22f2844979510e7c3fea5245c217ce985b6cdc5df16ffe7eab081d",
       "originalSha256": "adfde97040783dce863390269cb87db91be57a1ddacd88be8582e55d73314811"
     },
     {
@@ -59,7 +59,7 @@
     {
       "file": "state.md",
       "source": "docs/state-and-verification.md",
-      "sha256": "372ae8be69ed4568ab5da9beebfb83e5b258ecbee4f69fb98fea72ea166f6e30",
+      "sha256": "c3a1a00909847c9732217e8638ca3e038e7dd8f1a1701b25fc6491ab0d12f20f",
       "originalSha256": "0fe99470757e8f8df3c638c2bc09c77110da758f318149eb09f43cda6f40218b"
     }
   ]

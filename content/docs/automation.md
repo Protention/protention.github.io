@@ -210,7 +210,7 @@ finish or `recover` closes them. A series of reads is not a transaction or a fro
 For a stable copy with no writers or unfinished attempts, pass `--archive` to read
 without creating ledger locks.
 
-The executable [history example](https://github.com/Protention/ocura-oss/blob/61d98a6abeea23430ca45bbd46993c94a25ccbbd/examples/history/README.md) implements this
+The executable [history example](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/examples/history/README.md) implements this
 workflow using public Python readers. It accepts only a root, lists all pathways
 and runs, preserves unfinished attempts, and returns exact byte references
 (`ledger_id`, `run_id`, stream, digest, offset, length). Those references survive
