@@ -1,7 +1,26 @@
 # Release history
 
-Highlights from earlier releases. See [New in 0.9.0](https://protention.dev/#new-in-0-9-0)
+Highlights from earlier releases. See [New in 0.10.0](https://protention.dev/#new-in-0-10-0)
 for the latest release.
+
+## New in 0.9.0
+
+Version 0.9 read a ledger written by 0.8 and recorded into it without changing its
+format, so both versions can use the same project. Moving a ledger to the new record
+format is a choice: `ocura-oss settings upgrade=overwrite`. `verify` names records
+and logs written by a later version and leaves them alone, where it used to report
+damage. `run` shows output as the command writes it, and
+`ocura-oss settings compress=on` compresses large logs for every run in a project.
+See [ledgers written by 0.8](https://protention.dev/state/#format-compatibility-ledgers-written-by-0-8).
+
+Version 0.9 also added [`ocura-oss mcp`](https://protention.dev/cli/#mcp), a Model Context
+Protocol server. In that release an agent client could read the ledger through it and
+keep a run's note and tags, but could not record or change a run.
+[`note` and `tag`](https://protention.dev/cli/#note-and-tag) keep editable
+text and tags beside a finished run, and `runs --tag` lists the runs carrying a tag.
+`runs` and `show` keep an [index](https://protention.dev/state/#directory-layout-the-index) at
+`.ocura-oss/index.sqlite`, so they open only the records they return. None of these
+adds a dependency.
 
 ## New in 0.8.0
 
@@ -15,7 +34,7 @@ Version 0.7 added `runs` and `show` for history
 discovery, bounded verified log reads, opt-in [log compression](https://protention.dev/compression/), and
 opt-in `--json-errors` for structured failures. It also added
 `run --from ID --reason TEXT` to create and execute a variation in one call. The
-[history example](https://github.com/Protention/ocura-oss/blob/68dc7beb9d4f543e421172f50288306cbeb4b73b/examples/history/README.md) starts with only a project root, retains failed
+[history example](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/examples/history/README.md) starts with only a project root, retains failed
 retries and empty variations, and returns verified excerpts with stable references.
 
 ## New in 0.6.0

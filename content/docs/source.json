@@ -1,66 +1,66 @@
 {
-  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/68dc7beb9d4f543e421172f50288306cbeb4b73b",
-  "version": "0.9.0",
+  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/765462e5e335d1e2b59c37239219ee22b3d495ed",
+  "version": "0.10.0",
   "packageRepository": "https://github.com/Protention/ocura-oss",
-  "packageSourceRef": "68dc7beb9d4f543e421172f50288306cbeb4b73b",
+  "packageSourceRef": "765462e5e335d1e2b59c37239219ee22b3d495ed",
   "files": [
     {
       "file": "releases.md",
       "source": "docs/index.md",
-      "sha256": "2e9a6d7d4e67c8addc02274c4b6e900e05ddd7aae24d9178e9efaf7baca5be14",
-      "originalSha256": "50480a43dfc5f4f7778cf2d72674c0e711d1dee62c5391e3ebe33dbfd6b24a91",
-      "adaptation": "The 0.8 and 0.7 highlight paragraphs and New in 0.6.0/0.5.0 sections moved from the adapted overview, with a title and link to the current release. The 0.8 and 0.7 introductions use past tense."
+      "sha256": "0e16719ae7e60596e0d59ebbcaa44adeeec1e4307299332fe4810c20e13322f6",
+      "originalSha256": "31f6b9b696a682a2a456ca422d74f47b18b62cbd70a1d963fe2cda1b4e6be0f8",
+      "adaptation": "Highlights of 0.9 and earlier, carried over from earlier overviews, with a title and link to the current release. New in 0.9.0 moved here from the previous site overview, with its two introductions in past tense."
     },
     {
       "file": "ocura-oss.md",
       "source": "docs/index.md",
-      "sha256": "0382d0e10af165638220d6de14da4bc11973066adb2568388499271b6f986ade",
-      "originalSha256": "50480a43dfc5f4f7778cf2d72674c0e711d1dee62c5391e3ebe33dbfd6b24a91",
-      "adaptation": "Older release highlights moved to releases.md; a history link and legacy anchors were added. Only New in 0.9.0 remains in the overview."
+      "sha256": "1fb10ecec37e2341018774206dbef1e31ae772cb41e84274c875aea29dc8bb6e",
+      "originalSha256": "31f6b9b696a682a2a456ca422d74f47b18b62cbd70a1d963fe2cda1b4e6be0f8",
+      "adaptation": "A history link and legacy anchors were added after New in 0.10.0, the only New in section in the overview. Older release highlights are in releases.md."
     },
     {
       "file": "cli.md",
       "source": "docs/cli.md",
-      "sha256": "02d042a614feb13bebfc02a3d439c4c66b6ffb6f42ce30ddf10ad7c3cb17e8b3",
-      "originalSha256": "0fc445d1f27a9a262b679e00b7263db61848d1c96d2733d2cfa488152a7ce9ca",
+      "sha256": "9b236b12ac675912dd21dab2a3d33915af474a69bf51f53d4b582139879cf84d",
+      "originalSha256": "61849a35badbf088045048ec3cb81a498d9e6bf3b474aaa4699e72e56f37e8c2",
       "adaptation": "The legacy chokepoints inbound anchor leads to branch-points; the removed command is not advertised as supported."
     },
     {
       "file": "api.md",
       "source": "docs/python-api.md",
-      "sha256": "5818356213d30cb4fce90ea2acc49b2a43e8ff8ef9af4a3d977b50f92e75cadb",
-      "originalSha256": "05250354c95fdc3c01c4067bf2c7f1e96a0deb1024332d0692e2b4c67b0912a9",
+      "sha256": "816001a0394c560d9487df875061004143719bc3e0dddee8d0419ba083914ee6",
+      "originalSha256": "44d6ac39bdfb76575e651d7d3530b33024aefe7f439be22349d62d24ae3d2092",
       "adaptation": "Legacy inbound type anchors lead to the current type sections; this preserves links, not removed API aliases."
     },
     {
       "file": "automation.md",
       "source": "docs/automation.md",
-      "sha256": "c15c828807824761a6d832472f816cad803e3745a9f4ba163b5009f4124184f8",
-      "originalSha256": "2bf68c7560c3d5033de4c99eb097821b6da0310661e22e4b6d84bf0f153aacf5"
+      "sha256": "34aba22513a46e314486d3a0806577763447034563d7b9c486e9bb1a500f0d0f",
+      "originalSha256": "6af28cde6f089d7d10c20aa55eccc5205204d80a6695b278c2c5ac0c2541cc47"
     },
     {
       "file": "examples.md",
       "source": "docs/use-cases.md",
-      "sha256": "cadf6770a8645273f1f54cf52968686e9e0771c222ced1902a13147caa53daef",
-      "originalSha256": "5c5d2dda9808df32a92de3de885fde7c6111b656ae5b7e3ba4b1df70b8d3cffe"
+      "sha256": "a024cd78bc22f2844979510e7c3fea5245c217ce985b6cdc5df16ffe7eab081d",
+      "originalSha256": "adfde97040783dce863390269cb87db91be57a1ddacd88be8582e55d73314811"
     },
     {
       "file": "naming.md",
       "source": "docs/naming-migration.md",
-      "sha256": "574134c5166b3453d8d0a913bc315e19120201eadc201b450b3b594872e5e902",
-      "originalSha256": "a56f9b3eba4884f3a15c453ec50b4232a82771181a99aa2a4511a8401be3061c"
+      "sha256": "7ab40ddd3a866506036bb35522ee72fea75bc99d30a114c5e4787c610295210c",
+      "originalSha256": "2bf6c6f7bb3ef0c2afde2f9df7c1edd74324cc08799fd5d18b08035a3a7c6291"
     },
     {
       "file": "compression.md",
       "source": "docs/autocompression.md",
-      "sha256": "2aedb97527a7fabb984a1b05a8c858371043b5378ca372acbda3adaf60fdee49",
-      "originalSha256": "fd5e744dee73bdc46c7a1cb1a62205b45ac186fe121f225d0e108b960670ac56"
+      "sha256": "f143b1c813a063cc52c2faff4b6442801a788f792c29c7af9cf317ecedbe82d6",
+      "originalSha256": "e165e76db062a32949faae7833c8d6b5f47e6f84693da958b735f58e15c893c4"
     },
     {
       "file": "state.md",
       "source": "docs/state-and-verification.md",
-      "sha256": "90ab79b97718c9216bb56f54e69f2757a503f174ca0c327d457de56615c49648",
-      "originalSha256": "d8925e8359b85214a449e80a47463f5992679cb5f31b848b56d506a18ebceae7"
+      "sha256": "c3a1a00909847c9732217e8638ca3e038e7dd8f1a1701b25fc6491ab0d12f20f",
+      "originalSha256": "0fe99470757e8f8df3c638c2bc09c77110da758f318149eb09f43cda6f40218b"
     }
   ]
 }
