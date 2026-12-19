@@ -556,7 +556,7 @@ print(report.comparison.state.value)
 filtering, and unfinished attempt counts; `list_run_records()` lists all retained
 run records in start order. Neither metadata list verifies log contents.
 
-The [history example](https://github.com/Protention/ocura-oss/blob/bf73310defc050dfe1ce1ea2e9a8cfb74b494db1/examples/history/README.md) demonstrates a fresh caller
+The [history example](https://github.com/Protention/ocura-oss/blob/61d98a6abeea23430ca45bbd46993c94a25ccbbd/examples/history/README.md) demonstrates a fresh caller
 discovering every observed attempt and reading bounded, verified excerpts from an
 existing root. It leaves report composition and interpretation with the caller.
 

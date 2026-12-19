@@ -51,7 +51,7 @@ and the optional SQLite index. If an existing index permits group or other
 access, observed-value lookups scan records instead of adding values to that
 index. This preserves existing permissions and leaves earlier copies in place.
 On Windows, check directory and inherited file permissions, especially on
-older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/bf73310defc050dfe1ce1ea2e9a8cfb74b494db1/SECURITY.md#check-access-and-retention).
+older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/61d98a6abeea23430ca45bbd46993c94a25ccbbd/SECURITY.md#check-access-and-retention).
 
 `attempts/` holds one entry for each run that has started and is not yet finalized. It is empty when nothing is running and nothing was abandoned.
 
@@ -261,7 +261,7 @@ State from 0.4 and earlier gets the same message with schema version 1 and `"ocu
 
 A new state directory starts empty. Identifiers from the old one are unknown to it, so a branch cannot name an old branch point as its source: record the baseline again before branching from it. If you need comparisons or listings from the old records later, save them with the old version first, for example `ocura-oss compare --json --from ID` and `ocura-oss branch-points --json`.
 
-The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/bf73310defc050dfe1ce1ea2e9a8cfb74b494db1/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
+The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/61d98a6abeea23430ca45bbd46993c94a25ccbbd/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
 
 ## Record relationships
 
@@ -506,8 +506,10 @@ For these two sources only, Ocura OSS adds a temporary directory to `PYTHONPATH`
 
 Only unfinished attempts with mappings carry `requires: ["observed-recovery"]`.
 Ocura OSS 0.9.0 can read a completed run and ignore its optional `observed` field.
-It refuses to recover a marked attempt, leaving that journal for a version that
-understands the mappings. Run `recover` with this build or another capable reader.
+While a marked attempt is unfinished, 0.9.0's `attempts` and `recover` stop with an
+error that names it and do nothing else, so other abandoned attempts wait as well. Its
+`verify` and `runs` still work. The journal is left for a version that understands the
+mappings: run `recover` with 0.10 or later.
 Recovery preserves launch values already written to the journal. A Python value
 reported only at exit may be unavailable if the recorder stopped before saving
 the run. Earlier development builds wrote some unmarked mapped attempts. Use a
