@@ -222,7 +222,7 @@ python ocura-oss/examples/history/inspect_history.py --root ./ocura-oss-demo --a
 ```
 
 Use a new destination for the demo; if it already exists from an earlier run,
-skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/examples/history/README.md)
+skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/examples/history/README.md)
 explains the JSON report and how to inspect your own ledger. No optional dependencies
 are needed.
 
@@ -299,7 +299,8 @@ machine.
 - [State and verification](https://protention.dev/state/): records and checks
 - [Log compression](https://protention.dev/compression/): opt-in gzip storage, verified reading, fingerprints, and compatibility
 - [Examples](https://protention.dev/examples/): the primary walkthrough and demonstrations on `examples/0.10`
-- [Migration tool](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
+- [Known issues](https://protention.dev/known-issues/): open bugs in the current release, and how to avoid them
+- [Migration tool](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
 
 The documentation for the published release is at [protention.dev](https://protention.dev/).
 The repository's `docs/` directory follows `main`.
@@ -327,7 +328,7 @@ Anyone with write access can replace both records and checksums.
 
 ## Existing projects
 
-The [changelog](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/CHANGELOG.md)
+The [changelog](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/CHANGELOG.md)
 lists release changes. A [ledger shared with 0.8](https://protention.dev/state/#format-compatibility-ledgers-written-by-0-8)
 stays in schema 3 by default. Leave `--observe` off until the project can
 move to schema 4. Read the
@@ -335,12 +336,12 @@ move to schema 4. Read the
 
 ## Project status
 
-Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/LICENSE).
+Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/LICENSE).
 Versions 0.5.0 and earlier were released under MPL-2.0. The 0.x interface and record
 format may change before 1.0, and there is no production support commitment.
 
-Bug reports and focused pull requests are welcome. See [Contributing](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/CONTRIBUTING.md)
-and the [security policy](https://github.com/Protention/ocura-oss/blob/765462e5e335d1e2b59c37239219ee22b3d495ed/SECURITY.md).
+Bug reports and focused pull requests are welcome. See the [known issues](https://protention.dev/known-issues/),
+[Contributing](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/CONTRIBUTING.md) and the [security policy](https://github.com/Protention/ocura-oss/blob/4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e/SECURITY.md).
 
 ## Command help
 

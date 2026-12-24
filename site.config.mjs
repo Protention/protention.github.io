@@ -2,7 +2,7 @@ export const site = {
   origin: (process.env.SITE_URL || 'https://protention.dev').replace(/\/$/, ''),
   version: '0.10.0',
   repository: 'https://github.com/Protention/ocura-oss',
-  sourceRef: '765462e5e335d1e2b59c37239219ee22b3d495ed',
+  sourceRef: '4fa02468d1a9c40c7f59aa479014a30f3c2a7a8e',
 };
 
 export const pages = [
@@ -14,5 +14,6 @@ export const pages = [
   { route: '/naming/', previousRoute: '/docs/naming', label: 'Names and compatibility', file: 'naming.md', source: 'docs/naming-migration.md' },
   { route: '/compression/', previousRoute: '/docs/compression', label: 'Log compression', file: 'compression.md', source: 'docs/autocompression.md' },
   { route: '/state/', previousRoute: '/docs/state', label: 'State and verification', file: 'state.md', source: 'docs/state-and-verification.md' },
+  { route: '/known-issues/', previousRoute: '/docs/known-issues', label: 'Known issues', file: 'known-issues.md', source: 'docs/known-issues.md' },
   { route: '/releases/', previousRoute: '/docs/releases', label: 'Release history', file: 'releases.md', source: 'docs/index.md' },
 ];
