@@ -300,6 +300,7 @@
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   font-size: 1.65em;
   line-height: 1.25;
+  overflow-wrap: anywhere;
 }
 
 .docs-prose h3 {
