@@ -1,6 +1,6 @@
 # State and verification
 
-Version 0.10.0.
+Version 0.11.0.
 
 Ocura OSS stores records and command output under `.ocura-oss/` in one project directory. It does not use a service or a global project index.
 
@@ -51,7 +51,7 @@ and the optional SQLite index. If an existing index permits group or other
 access, observed-value lookups scan records instead of adding values to that
 index. This preserves existing permissions and leaves earlier copies in place.
 On Windows, check directory and inherited file permissions, especially on
-older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/SECURITY.md#check-access-and-retention).
+older Python patch releases. See [access and retention](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/SECURITY.md#check-access-and-retention).
 
 `attempts/` holds one entry for each run that has started and is not yet finalized. It is empty when nothing is running and nothing was abandoned.
 
@@ -261,7 +261,7 @@ State from 0.4 and earlier gets the same message with schema version 1 and `"ocu
 
 A new state directory starts empty. Identifiers from the old one are unknown to it, so a branch cannot name an old branch point as its source: record the baseline again before branching from it. If you need comparisons or listings from the old records later, save them with the old version first, for example `ocura-oss compare --json --from ID` and `ocura-oss branch-points --json`.
 
-The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
+The optional [repository-only migration script](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/tools/migrations/README.md) converts complete 0.4 state to schema 2, for use with 0.5 to 0.7. There is no conversion to schema 3.
 
 ## Record relationships
 
@@ -421,7 +421,7 @@ A run records nothing about its surroundings unless asked. Two options add a `co
 | `run --context`, or `context=True` | `platform`: the operating system name, release, and machine type. `git`: the checked-out revision and whether the work tree differs from it, or null when the project root is not inside a work tree with at least one commit or git is unavailable |
 | `run --context-file PATH`, or `context_files=[...]` | `files`: the size and SHA-256 of each named file, read just before launch. A relative path is resolved against the project root. A file that cannot be read stops the run before the command launches |
 
-The work tree is `dirty` when it has modified or untracked files other than `.ocura-oss/` itself. Untracked files and changes inside submodules count whatever the user's or repository's git settings say about showing them. Files matched by ignore rules do not count. Reading git state runs `git` twice in the project root; that is the only extra process, and only with `--context`.
+The work tree is `dirty` when it has modified or untracked files other than `.ocura-oss/` itself. Untracked files and changes inside submodules count whatever the user's or repository's git settings say about showing them. Files matched by ignore rules do not count. Reading git state runs the `git` on `PATH` twice in the project root; that is the only extra process, and only with `--context`.
 
 Context is a description, not a guarantee:
 

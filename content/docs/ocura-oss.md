@@ -1,6 +1,6 @@
 # Ocura OSS
 
-Version 0.10.0.
+Version 0.11.0.
 
 Keep the original error after you fix a failing command. Ocura OSS records
 runs in your project so you can compare two attempts, see which recorded inputs changed,
@@ -10,24 +10,25 @@ Ocura OSS is a standalone Python package. Use it from the terminal, Python,
 or a coding agent. It requires Python 3.11 or later and has no runtime
 dependencies, accounts, or servers to set up.
 
-## New in 0.10.0
+## New in 0.11.0
 
-- **Compare any two runs.** [`compare RUN_A RUN_B`](https://protention.dev/cli/#two-specific-runs) works
-  on runs already recorded, including retries. It reports the relationship, which
-  labels changed, and whether the command, launch context, and verified output differ.
-- **Observe project values.** After you review an `ocura-oss.toml` mapping,
-  `run --observe` records values the program used, such as a flag, a configuration
-  key, or what `argparse` returned. [`runs --observed`](https://protention.dev/cli/#runs-and-show) finds
-  runs by them. See [observed values](https://protention.dev/state/#stored-information-observed-values).
-- **Record less.** [`run --minimal`](https://protention.dev/cli/#run) keeps a run's outcome and timing and
-  leaves out its arguments, labels, and output.
-- **Record from an MCP client.** [`mcp --allow-run COMMAND`](https://protention.dev/cli/#mcp-let-a-client-record-runs)
-  lets an agent client start the commands you name, then wait for or stop them.
-- **Run commands from other packages.** [`ocura-oss ext NAME`](https://protention.dev/cli/#ext) runs a
-  command that another installed package registers. Such a command can record
-  outside facts with a run, such as the machine's hardware. Experimental.
-- **New ledgers stay out of Git.** `init` and `demo` write `.ocura-oss/.gitignore`.
+- **A paused display no longer cuts a log short.** If capture fails, the attempt stays
+  open for `recover`. Recovered logs may be incomplete.
+  [Check runs from earlier releases](https://protention.dev/known-issues/#a-log-can-miss-the-end-of-the-output),
+  because `verify` cannot point them out.
+- **`python` is the one you activated.** `run` finds programs on `PATH` on Windows too.
+  `ocura-oss run -- python` starts your virtual environment's Python, and batch files
+  such as `npm` start by name.
+- **The newest runs come first.** [`runs`](https://protention.dev/cli/#runs-and-show) starts with the latest,
+  and `--command` adds what each one ran. To follow new arrivals from a saved cursor,
+  use `--oldest-first` or `oldest_first=True` in Python. MCP keeps the original order.
+- **The output is the command's own.** `run` prints its own lines on stderr, so
+  `ocura-oss run -- COMMAND | tail` shows the command's last lines. A script that reads
+  the run ID from stdout should use `--json`.
+- **Comparisons name the changed files.** [`compare RUN_A RUN_B`](https://protention.dev/cli/#two-specific-runs)
+  used to say only that files changed.
 
+<a id="new-in-0-10-0"></a>
 <a id="new-in-0-9-0"></a>
 <a id="new-in-0-8-0"></a>
 <a id="new-in-0-7-0"></a>
@@ -95,7 +96,7 @@ left run:  failed 0.413377s  exit 1  run-2bbd802c3adc40668bfddb89b5dd84e2
 right run: passed 0.249236s  exit 0  run-d02efcea1e444061827dfe1c9da075a5
   labels: (none)
   command: unchanged
-  context: changed files
+  context: changed file:settings.json
   stdout: changed (0 -> 21 bytes)
   stderr: changed (70 -> 0 bytes)
 ```
@@ -128,10 +129,10 @@ an agent. New ledgers include `.ocura-oss/.gitignore`. For older ones, ignore
 
 ## Choose the comparison
 
-- **Two runs you already made.** Find them with `ocura-oss runs`. Pass the two
-  run IDs to `ocura-oss compare RUN_A RUN_B` in the order you want. Unique
-  prefixes of at least four hexadecimal characters work too. This also
-  lets you pick an earlier retry.
+- **Two runs you already made.** Find them with `ocura-oss runs`, which lists the
+  newest first. Add `--command` to see what each one ran. Pass the two run IDs to
+  `ocura-oss compare RUN_A RUN_B` in the order you want. Unique prefixes of at least
+  four hexadecimal characters work too. This also lets you pick an earlier retry.
 - **A planned variation.** Use a run's `branch_point_id` to record a reason.
   In the example below replace `POINT` with that ID and supply your command.
 
@@ -222,12 +223,12 @@ python ocura-oss/examples/history/inspect_history.py --root ./ocura-oss-demo --a
 ```
 
 Use a new destination for the demo; if it already exists from an earlier run,
-skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/examples/history/README.md)
+skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/examples/history/README.md)
 explains the JSON report and how to inspect your own ledger. No optional dependencies
 are needed.
 
 The fuller CI-report, autoregressive, and Dream demonstrations live on the
-semi-permanent [`examples/0.10` branch](https://github.com/Protention/ocura-oss/tree/examples/0.10).
+semi-permanent [`examples/0.11` branch](https://github.com/Protention/ocura-oss/tree/examples/0.11).
 See [use cases](https://protention.dev/examples/) for their requirements and checkout instructions.
 
 ## Python and automation
@@ -298,9 +299,9 @@ machine.
 - [Python API](https://protention.dev/api/): functions, typed results, and `Store`
 - [State and verification](https://protention.dev/state/): records and checks
 - [Log compression](https://protention.dev/compression/): opt-in gzip storage, verified reading, fingerprints, and compatibility
-- [Examples](https://protention.dev/examples/): the primary walkthrough and demonstrations on `examples/0.10`
+- [Examples](https://protention.dev/examples/): the primary walkthrough and demonstrations on `examples/0.11`
 - [Known issues](https://protention.dev/known-issues/): open bugs in the current release, and how to avoid them
-- [Migration tool](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
+- [Migration tool](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/tools/migrations/README.md): optional import of 0.4 ledgers, downloaded separately
 
 The documentation for the published release is at [protention.dev](https://protention.dev/).
 The repository's `docs/` directory follows `main`.
@@ -328,7 +329,7 @@ Anyone with write access can replace both records and checksums.
 
 ## Existing projects
 
-The [changelog](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/CHANGELOG.md)
+The [changelog](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/CHANGELOG.md)
 lists release changes. A [ledger shared with 0.8](https://protention.dev/state/#format-compatibility-ledgers-written-by-0-8)
 stays in schema 3 by default. Leave `--observe` off until the project can
 move to schema 4. Read the
@@ -336,12 +337,12 @@ move to schema 4. Read the
 
 ## Project status
 
-Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/LICENSE).
+Ocura OSS is research software under the [Apache License 2.0](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/LICENSE).
 Versions 0.5.0 and earlier were released under MPL-2.0. The 0.x interface and record
 format may change before 1.0, and there is no production support commitment.
 
 Bug reports and focused pull requests are welcome. See the [known issues](https://protention.dev/known-issues/),
-[Contributing](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/CONTRIBUTING.md) and the [security policy](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/SECURITY.md).
+[Contributing](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/CONTRIBUTING.md) and the [security policy](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/SECURITY.md).
 
 ## Command help
 
