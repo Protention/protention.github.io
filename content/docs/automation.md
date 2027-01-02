@@ -219,7 +219,7 @@ Keep the same order for the entire walk. New runs can appear between reads.
 For a stable copy with no writers or unfinished attempts, pass `--archive` to read
 without creating ledger locks.
 
-The executable [history example](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) implements this
+The executable [history example](https://github.com/Protention/ocura-oss/blob/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e/examples/history/README.md) implements this
 workflow using public Python readers. It accepts only a root, lists all pathways
 and runs, preserves unfinished attempts, and returns exact byte references
 (`ledger_id`, `run_id`, stream, digest, offset, length). Those references survive

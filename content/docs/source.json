@@ -1,20 +1,20 @@
 {
-  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/104b9b97a90fc7e4a36718540fd4c37391c4d98d",
+  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e",
   "version": "0.11.0",
   "packageRepository": "https://github.com/Protention/ocura-oss",
-  "packageSourceRef": "104b9b97a90fc7e4a36718540fd4c37391c4d98d",
+  "packageSourceRef": "75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e",
   "files": [
     {
       "file": "releases.md",
       "source": "docs/index.md",
-      "sha256": "baa0b386cd4e68d964d2363070805689240d50a9d44917126829ecfbcfd9e5d6",
+      "sha256": "03afae2039290de613ccdd7682afb39372eb70f3967628763b09e4e1895755cc",
       "originalSha256": "8ce82cb4dc8f6bab8d916b81bc9a85a9ed0b8809f5c64d779e7fc543c9baba24",
       "adaptation": "Highlights through 0.10.0 from earlier overviews, with a title and link to the current release. The 0.10.0 section comes from the previous site overview."
     },
     {
       "file": "ocura-oss.md",
       "source": "docs/index.md",
-      "sha256": "2dc29862021caa649435c323d9d5315a8aeec6c95e57becd777d314e1b93fbd3",
+      "sha256": "f204a1c14021751d90b779f23de3fbf594f8f8d48b819d083ade5818cec3808d",
       "originalSha256": "8ce82cb4dc8f6bab8d916b81bc9a85a9ed0b8809f5c64d779e7fc543c9baba24",
       "adaptation": "A history link and legacy anchors follow New in 0.11.0. Earlier release highlights are in releases.md."
     },
@@ -28,22 +28,23 @@
     {
       "file": "api.md",
       "source": "docs/python-api.md",
-      "sha256": "1ca838edd1a06496a74ca63987489d0824088949b39bb31d2803f8032b49be5e",
+      "sha256": "8160187e97907dc0a246ab9011c0ff5a55bf8a29fa7d8e14359a57adb7bd7a88",
       "originalSha256": "9aa4e2f3f0b5c33753fd6a39e23adfec1f24c07942664d4e11d702dd12ee19c6",
       "adaptation": "Legacy inbound type anchors lead to the current type sections; this preserves links, not removed API aliases."
     },
     {
       "file": "automation.md",
       "source": "docs/automation.md",
-      "sha256": "895f627f4dc7da802724739510c421f57c403a4ef194857067e9d2092ce9e3d3",
+      "sha256": "ffae95cfddefeef8e807976381d665ffeda555a858982ce913ae1d742fc1fff9",
       "originalSha256": "f9b56d257f988d2ef2de79fec575c580c06bae3823c5f7ba0ee0358c2b424295",
       "adaptation": "Preserve links to the former Command workflow heading and its subsection under Workflow for scripts."
     },
     {
       "file": "examples.md",
       "source": "docs/use-cases.md",
-      "sha256": "515ec280ab5dbc2600a1b3a37ab0fe32768098e159efec68797e66df99531722",
-      "originalSha256": "45e763b7f4e0ed9a18a5be6e6183bb53d5beb2e1b21f3eeee936a2e65083f974"
+      "sha256": "5b2851f94a1cf266c73c012e586e4d8ff2572ced45ef55ec9e5ec643f2e382a3",
+      "originalSha256": "45e763b7f4e0ed9a18a5be6e6183bb53d5beb2e1b21f3eeee936a2e65083f974",
+      "adaptation": "Use the published package for the examples. The catalog branch is maintained separately."
     },
     {
       "file": "naming.md",
@@ -60,13 +61,13 @@
     {
       "file": "state.md",
       "source": "docs/state-and-verification.md",
-      "sha256": "810716743b4751b1c8585a8e4a598cf3fab28effb94c88b56806aee6804ffa3f",
+      "sha256": "497af62f5a570c77be8771cf7dd611e84d61d52ab5b2284481eb009d95852885",
       "originalSha256": "e39bebf8c94ef0044c28059253c267b0baa1eb3087d1c104927bff67e7aae610"
     },
     {
       "file": "known-issues.md",
       "source": "docs/known-issues.md",
-      "sha256": "a88a9a6ab59a37b17954c82560756ad4055f60cb7202fecbd5102e28c6e76556",
+      "sha256": "44e6a1879bbdd940ea0a8cf632d43a21b5320e5d267ce22dc2d03d3bfb42d504",
       "originalSha256": "1fcba26a216ca5adc7f9247ab300119011a8622e2176f57bac38aa760b02cab8",
       "adaptation": "Preserve the nine original issue links now that those sections appear under Runs recorded by earlier releases."
     }

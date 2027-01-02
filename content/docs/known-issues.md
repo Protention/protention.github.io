@@ -110,5 +110,5 @@ ledger with `ocura-oss verify --json` before retrying.
 Open an [issue](https://github.com/Protention/ocura-oss/issues) with your operating system
 and Python version, the command, what you expected, and what happened. Remove secrets from
 commands and logs first. Report a security problem
-[privately](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/SECURITY.md#reporting-a-vulnerability). This page does not list those before
+[privately](https://github.com/Protention/ocura-oss/blob/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e/SECURITY.md#reporting-a-vulnerability). This page does not list those before
 a fix is released.

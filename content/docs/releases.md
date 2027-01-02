@@ -52,7 +52,7 @@ Version 0.7 added `runs` and `show` for history
 discovery, bounded verified log reads, opt-in [log compression](https://protention.dev/compression/), and
 opt-in `--json-errors` for structured failures. It also added
 `run --from ID --reason TEXT` to create and execute a variation in one call. The
-[history example](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) starts with only a project root, retains failed
+[history example](https://github.com/Protention/ocura-oss/blob/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e/examples/history/README.md) starts with only a project root, retains failed
 retries and empty variations, and returns verified excerpts with stable references.
 
 ## New in 0.6.0

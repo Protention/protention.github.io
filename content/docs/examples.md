@@ -18,7 +18,7 @@ ocura-oss demo --root ./ocura-oss-demo
 python examples/history/inspect_history.py --root ./ocura-oss-demo --archive
 ```
 
-The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) explains the report and
+The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e/examples/history/README.md) explains the report and
 how to inspect your own ledger. No optional dependencies are needed.
 
 ## Fuller demonstrations
@@ -33,8 +33,7 @@ git rev-parse HEAD
 python -m pip install ocura-oss==0.11.0
 ```
 
-Follow the selected guide for any optional dependencies. The branch's package
-source also matches 0.11.0, so `python -m pip install .` works for package development.
+Follow the selected guide for any optional dependencies.
 
 The examples branch has its own CI checks, including PyTorch and JAX CPU workflows.
 Record the checked-out commit when retaining results you need to reproduce.
