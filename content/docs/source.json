@@ -42,9 +42,8 @@
     {
       "file": "examples.md",
       "source": "docs/use-cases.md",
-      "sha256": "5b2851f94a1cf266c73c012e586e4d8ff2572ced45ef55ec9e5ec643f2e382a3",
-      "originalSha256": "45e763b7f4e0ed9a18a5be6e6183bb53d5beb2e1b21f3eeee936a2e65083f974",
-      "adaptation": "Use the published package for the examples. The catalog branch is maintained separately."
+      "sha256": "cde73540bcdaa52371595ae2d659aae43bc32b44644a9338f95159da33ecac3c",
+      "originalSha256": "45e763b7f4e0ed9a18a5be6e6183bb53d5beb2e1b21f3eeee936a2e65083f974"
     },
     {
       "file": "naming.md",

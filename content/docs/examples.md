@@ -33,7 +33,8 @@ git rev-parse HEAD
 python -m pip install ocura-oss==0.11.0
 ```
 
-Follow the selected guide for any optional dependencies.
+Follow the selected guide for any optional dependencies. The branch's package
+source also matches 0.11.0, so `python -m pip install .` works for package development.
 
 The examples branch has its own CI checks, including PyTorch and JAX CPU workflows.
 Record the checked-out commit when retaining results you need to reproduce.
