@@ -1,7 +1,25 @@
 # Release history
 
-Highlights from earlier releases. See [New in 0.10.0](https://protention.dev/#new-in-0-10-0)
+Highlights from earlier releases. See [New in 0.11.0](https://protention.dev/#new-in-0-11-0)
 for the latest release.
+
+## New in 0.10.0
+
+- **Compare any two runs.** [`compare RUN_A RUN_B`](https://protention.dev/cli/#two-specific-runs) works
+  on runs already recorded, including retries. It reports the relationship, which
+  labels changed, and whether the command, launch context, and verified output differ.
+- **Observe project values.** After you review an `ocura-oss.toml` mapping,
+  `run --observe` records values the program used, such as a flag, a configuration
+  key, or what `argparse` returned. [`runs --observed`](https://protention.dev/cli/#runs-and-show) finds
+  runs by them. See [observed values](https://protention.dev/state/#stored-information-observed-values).
+- **Record less.** [`run --minimal`](https://protention.dev/cli/#run) keeps a run's outcome and timing and
+  leaves out its arguments, labels, and output.
+- **Record from an MCP client.** [`mcp --allow-run COMMAND`](https://protention.dev/cli/#mcp-let-a-client-record-runs)
+  lets an agent client start the commands you name, then wait for or stop them.
+- **Run commands from other packages.** [`ocura-oss ext NAME`](https://protention.dev/cli/#ext) runs a
+  command that another installed package registers. Such a command can record
+  outside facts with a run, such as the machine's hardware. Experimental.
+- **New ledgers stay out of Git.** `init` and `demo` write `.ocura-oss/.gitignore`.
 
 ## New in 0.9.0
 
@@ -34,7 +52,7 @@ Version 0.7 added `runs` and `show` for history
 discovery, bounded verified log reads, opt-in [log compression](https://protention.dev/compression/), and
 opt-in `--json-errors` for structured failures. It also added
 `run --from ID --reason TEXT` to create and execute a variation in one call. The
-[history example](https://github.com/Protention/ocura-oss/blob/5e7531893b2dc5ea63f058d22b0d0924a11982a7/examples/history/README.md) starts with only a project root, retains failed
+[history example](https://github.com/Protention/ocura-oss/blob/75a1121401753b1f9ce9bad0d2c9f09ea3c6a98e/examples/history/README.md) starts with only a project root, retains failed
 retries and empty variations, and returns verified excerpts with stable references.
 
 ## New in 0.6.0
