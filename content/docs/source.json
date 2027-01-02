@@ -1,47 +1,48 @@
 {
-  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b",
+  "copiedFrom": "https://github.com/Protention/ocura-oss/tree/104b9b97a90fc7e4a36718540fd4c37391c4d98d",
   "version": "0.11.0",
   "packageRepository": "https://github.com/Protention/ocura-oss",
-  "packageSourceRef": "e6195a9dac5f07d9e2d70a54635c15d554ed8b2b",
+  "packageSourceRef": "104b9b97a90fc7e4a36718540fd4c37391c4d98d",
   "files": [
     {
       "file": "releases.md",
       "source": "docs/index.md",
-      "sha256": "787626bc1254afef7f2e1ee54de13b8b0cc5271bb372f93e32991615b0fa910d",
-      "originalSha256": "28317c855699602bec370bdb8daab7001580efd1c017c0fd3c60e8d934838147",
+      "sha256": "baa0b386cd4e68d964d2363070805689240d50a9d44917126829ecfbcfd9e5d6",
+      "originalSha256": "8ce82cb4dc8f6bab8d916b81bc9a85a9ed0b8809f5c64d779e7fc543c9baba24",
       "adaptation": "Highlights through 0.10.0 from earlier overviews, with a title and link to the current release. The 0.10.0 section comes from the previous site overview."
     },
     {
       "file": "ocura-oss.md",
       "source": "docs/index.md",
-      "sha256": "6589f7fd86b3ee54ea0518ec375ef37cc9996fb912e979bddd1ecc396cb5cb28",
-      "originalSha256": "28317c855699602bec370bdb8daab7001580efd1c017c0fd3c60e8d934838147",
+      "sha256": "2dc29862021caa649435c323d9d5315a8aeec6c95e57becd777d314e1b93fbd3",
+      "originalSha256": "8ce82cb4dc8f6bab8d916b81bc9a85a9ed0b8809f5c64d779e7fc543c9baba24",
       "adaptation": "A history link and legacy anchors follow New in 0.11.0. Earlier release highlights are in releases.md."
     },
     {
       "file": "cli.md",
       "source": "docs/cli.md",
-      "sha256": "89cfbed24e62a0777dd4289f93cefe8d7570bd0e186da90411fdc145ed3d096d",
-      "originalSha256": "b7bf26c2859d767708cd024da764b5e0685245dfc52352eed192625d3931b607",
+      "sha256": "e4227aa0aee7179d22a78b22a99dcbc7e038fb167947333eddd55f88f693ee6d",
+      "originalSha256": "1c5b6bb0d42fc70b34955f76af1d9f265912cdce662395ef37358cde1633e35b",
       "adaptation": "The legacy chokepoints inbound anchor leads to branch-points; the removed command is not advertised as supported."
     },
     {
       "file": "api.md",
       "source": "docs/python-api.md",
-      "sha256": "e2c7b357c140132f9f1eba27096be3e0b8a46bb4f1d681849cb23b8dd7e81b99",
-      "originalSha256": "ec183a685b30178b89f591e26dedc43a34379be6528f2ada6d21fd1a29982854",
+      "sha256": "1ca838edd1a06496a74ca63987489d0824088949b39bb31d2803f8032b49be5e",
+      "originalSha256": "9aa4e2f3f0b5c33753fd6a39e23adfec1f24c07942664d4e11d702dd12ee19c6",
       "adaptation": "Legacy inbound type anchors lead to the current type sections; this preserves links, not removed API aliases."
     },
     {
       "file": "automation.md",
       "source": "docs/automation.md",
-      "sha256": "1430d6d46e03d816d8b91f5e6af11e9882da678013074674cf4fbc9eb6efec74",
-      "originalSha256": "517c8cfab28f156015bf0151f69e7106d4ad49c269a2df793d05f7ca90f341b6"
+      "sha256": "895f627f4dc7da802724739510c421f57c403a4ef194857067e9d2092ce9e3d3",
+      "originalSha256": "f9b56d257f988d2ef2de79fec575c580c06bae3823c5f7ba0ee0358c2b424295",
+      "adaptation": "Preserve links to the former Command workflow heading and its subsection under Workflow for scripts."
     },
     {
       "file": "examples.md",
       "source": "docs/use-cases.md",
-      "sha256": "959a2efdc86dc1df5a4323fe01cc1ae45b28c15cf2303a5e6b0c27e648296f1b",
+      "sha256": "515ec280ab5dbc2600a1b3a37ab0fe32768098e159efec68797e66df99531722",
       "originalSha256": "45e763b7f4e0ed9a18a5be6e6183bb53d5beb2e1b21f3eeee936a2e65083f974"
     },
     {
@@ -59,14 +60,14 @@
     {
       "file": "state.md",
       "source": "docs/state-and-verification.md",
-      "sha256": "f0f079ef4e1a048076494bc6d729f046f92265c8dec4d3642bb511db8f289674",
-      "originalSha256": "9972100ba751c59d8bef5a34a5b32abeb31f003accda38e0c5a6c54c00787103"
+      "sha256": "810716743b4751b1c8585a8e4a598cf3fab28effb94c88b56806aee6804ffa3f",
+      "originalSha256": "e39bebf8c94ef0044c28059253c267b0baa1eb3087d1c104927bff67e7aae610"
     },
     {
       "file": "known-issues.md",
       "source": "docs/known-issues.md",
-      "sha256": "43988200dd6165ab04100d8d4f2c303227d82ddd3def8a090c52ab35b02c2ef5",
-      "originalSha256": "f69574a090c97eadaa377d556fe6af53de581b1338c686c9387afe0a44ba6d68",
+      "sha256": "a88a9a6ab59a37b17954c82560756ad4055f60cb7202fecbd5102e28c6e76556",
+      "originalSha256": "1fcba26a216ca5adc7f9247ab300119011a8622e2176f57bac38aa760b02cab8",
       "adaptation": "Preserve the nine original issue links now that those sections appear under Runs recorded by earlier releases."
     }
   ]

@@ -9,11 +9,15 @@ Ocura OSS can be called from a shell, a Python program, or an AI agent's existin
 command tool. Use it when you want a durable record connecting a baseline to later
 variations, with reasons, outputs, and verification.
 
-An agent whose client speaks the Model Context Protocol can also read the ledger
-through [`ocura-oss mcp`](https://protention.dev/cli/#mcp), which offers `runs`, `show`, `logs`, `compare`,
-`verify`, and `attempts` as tools, and keep a run's [note and tags](https://protention.dev/cli/#note-and-tag)
-with `note` and `tag`. It can record runs only if the server was started with
-[`--allow-run`](https://protention.dev/cli/#mcp-let-a-client-record-runs). Otherwise, use the commands below.
+A coding agent with a shell needs no setup. Tell it once, for example in `AGENTS.md`:
+
+> Record runs with `ocura-oss run -- COMMAND`. Retry with `--from` and `--reason`,
+> so attempts stay linked.
+
+The text output names the run, its branch point and the log to read. Use `--json` in
+scripts, or if a smaller model misreads the text. For a client without a shell, use
+[`ocura-oss mcp`](https://protention.dev/cli/#mcp). It can record runs only if you start it with
+[`--allow-run`](https://protention.dev/cli/#mcp-let-a-client-record-runs).
 
 ## Decide what a job may save
 
@@ -53,7 +57,9 @@ caller, including through MCP. `--archive` still permits reads. If an agent
 only needs a comparison, consider sharing the reviewed two-ID summary
 without `--command`. Check even the names, file paths and IDs before sharing.
 
-## Command workflow
+<a id="command-workflow"></a>
+
+## Workflow for scripts
 
 1. Call `init --json` once and retain the project root and default pathway ID.
 2. Execute the baseline through `run --json`; retain its branch point ID, returned
@@ -94,10 +100,8 @@ declaration does both. A program that builds the argument list itself needs no
 quoting; a PowerShell command line must quote the placeholder. Handle nonzero exits: `run` still returns a recorded result for a failed
 command, interruption, or launch failure. See [CLI](https://protention.dev/cli/).
 
-Keep captured workloads in the foreground. Wait for children that inherit stdout
-or stderr before the command returns. Launch any child that must keep running with
-both streams redirected elsewhere.
-JSON output does not change this requirement; see
+Redirect the output of any program that must keep running after the command returns,
+such as a server. With `--json`, what it prints later changes the saved log; see
 [when the command finishes](https://protention.dev/state/#attempts-and-recovery-when-the-command-finishes).
 
 To stop a run early, send the `run` process `SIGTERM`, or Ctrl+Break on Windows:
@@ -111,6 +115,8 @@ rerunning the work. The [autoregressive example](https://github.com/Protention/o
 client of this interface, with PyTorch/JAX choices and an optional Ray Core executor.
 See [use cases](https://protention.dev/examples/) for the separate checkout and requirements.
 The [Python API](https://protention.dev/api/) provides the same operations with typed results.
+
+<a id="command-workflow-from-a-run-result-to-the-next-command"></a>
 
 ### From a run result to the next command
 
@@ -208,13 +214,12 @@ exit can still mean `no_branch` or `partial`. Check `state` and the selected run
 For a large history, `runs --limit N --after ID` pages back from the newest run. To
 pick up runs that finish later, resume with `--oldest-first --after ID`; the
 [CLI reference](https://protention.dev/cli/#runs-and-show) explains how unfinished attempts affect a walk.
-In Python, pass `oldest_first=True` to keep following new runs. MCP still lists oldest
-first by default. For newest first, pass `"newest_first": true` on every MCP page.
+In Python, pass `oldest_first=True` to keep following new runs.
 Keep the same order for the entire walk. New runs can appear between reads.
 For a stable copy with no writers or unfinished attempts, pass `--archive` to read
 without creating ledger locks.
 
-The executable [history example](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/examples/history/README.md) implements this
+The executable [history example](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) implements this
 workflow using public Python readers. It accepts only a root, lists all pathways
 and runs, preserves unfinished attempts, and returns exact byte references
 (`ledger_id`, `run_id`, stream, digest, offset, length). Those references survive

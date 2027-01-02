@@ -500,7 +500,7 @@ What recovery writes depends on how far the recorder got:
 
 An abandoned run record has `None` for `finished_at`, `duration_seconds`, `return_code`, and `launch_error_category`. Output captured before the recorder stopped is retained and measured, so it verifies afterward.
 
-Attempts that a live process is still recording are left alone, so recovery is safe while other runs are in flight. Call it only after the abandoned command itself has stopped: a command that outlived its recorder can keep writing to logs that recovery has measured.
+Attempts that a live process is still recording are left alone, so recovery is safe while other runs are in flight. On Linux and macOS that includes a command that outlived its killed recorder. See [when the recorder stops](https://protention.dev/state/#attempts-and-recovery-when-the-recorder-stops).
 
 #### Example
 
@@ -560,7 +560,7 @@ print(report.comparison.state.value)
 filtering, and unfinished attempt counts; `list_run_records()` lists all retained
 run records in start order. Neither metadata list verifies log contents.
 
-The [history example](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/examples/history/README.md) demonstrates a fresh caller
+The [history example](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) demonstrates a fresh caller
 discovering every observed attempt and reading bounded, verified excerpts from an
 existing root. It leaves report composition and interpretation with the caller.
 
@@ -1257,7 +1257,7 @@ Return unfinished attempts with their state, ordered by start time and then iden
 
 #### Returns
 
-A list of `(attempt, state)` pairs. The state is `AttemptState.RUNNING` while a live process is recording the attempt and `AttemptState.ABANDONED` once that process has stopped without finalizing it. A finalized attempt is a run record and is not listed.
+A list of `(attempt, state)` pairs. The state is `AttemptState.RUNNING` while the attempt's recorder is alive or, on Linux and macOS, its command still runs. It is `AttemptState.ABANDONED` once they have stopped without finalizing it. A finalized attempt is a run record and is not listed.
 
 #### Raises
 

@@ -18,7 +18,7 @@ ocura-oss demo --root ./ocura-oss-demo
 python examples/history/inspect_history.py --root ./ocura-oss-demo --archive
 ```
 
-The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/examples/history/README.md) explains the report and
+The demo destination must be new. If you already ran it, skip that command. The [history guide](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/examples/history/README.md) explains the report and
 how to inspect your own ledger. No optional dependencies are needed.
 
 ## Fuller demonstrations

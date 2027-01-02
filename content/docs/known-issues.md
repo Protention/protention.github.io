@@ -3,7 +3,7 @@
 Version 0.11.0.
 
 One PowerShell limitation remains in Ocura OSS 0.11.0. If you used 0.10.0 or earlier,
-[check your older runs and exports](https://protention.dev/known-issues/#runs-recorded-by-earlier-releases). Updated 2026-12-29.
+[check your older runs and exports](https://protention.dev/known-issues/#runs-recorded-by-earlier-releases). Updated 2027-01-01.
 
 | Issue | Affects | Fix |
 | --- | --- | --- |
@@ -110,5 +110,5 @@ ledger with `ocura-oss verify --json` before retrying.
 Open an [issue](https://github.com/Protention/ocura-oss/issues) with your operating system
 and Python version, the command, what you expected, and what happened. Remove secrets from
 commands and logs first. Report a security problem
-[privately](https://github.com/Protention/ocura-oss/blob/e6195a9dac5f07d9e2d70a54635c15d554ed8b2b/SECURITY.md#reporting-a-vulnerability). This page does not list those before
+[privately](https://github.com/Protention/ocura-oss/blob/104b9b97a90fc7e4a36718540fd4c37391c4d98d/SECURITY.md#reporting-a-vulnerability). This page does not list those before
 a fix is released.
